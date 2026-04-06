@@ -1,0 +1,220 @@
+/* ===== GLOBAL ===== */
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+padding:0;
+background:#f4f6f9;
+}
+
+
+/* ===== LOGIN ===== */
+
+.login-container{
+width:350px;
+margin:100px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+text-align:center;
+}
+
+.login-container h2{
+margin-bottom:20px;
+color:#1e3c72;
+}
+
+.login-container input{
+width:100%;
+padding:10px;
+margin:8px 0;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+.login-container button{
+width:100%;
+padding:10px;
+background:#ff7a18;
+border:none;
+border-radius:6px;
+color:white;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-container button:hover{
+background:#ff5400;
+transform:scale(1.03);
+}
+
+
+/* ===== SWITCH LOGIN REGISTER ===== */
+
+.switch{
+display:flex;
+justify-content:center;
+gap:10px;
+margin-bottom:15px;
+}
+
+.switch button{
+padding:6px 15px;
+background:#1e3c72;
+color:white;
+border:none;
+border-radius:20px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.switch button:hover{
+background:#ff7a18;
+}
+
+.info-text{
+font-size:12px;
+color:#777;
+}
+
+
+/* ===== HERO INDEX ===== */
+
+.hero{
+height:60vh;
+background-image:url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+/* overlay gelap */
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+}
+
+/* isi hero di atas overlay */
+.hero div{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:900;
+color:white;
+text-shadow:0 4px 20px rgba(0,0,0,0.9);
+}
+
+.hero p{
+font-size:20px;
+font-weight:500;
+text-shadow:0 3px 10px rgba(0,0,0,0.8);
+}
+
+/* ===== DESTINASI ===== */
+
+.title{
+font-weight:bold;
+color:#1e3c72;
+margin-bottom:20px;
+}
+
+
+/* CARD WISATA */
+
+.wisata-card{
+border:none;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.12);
+transition:0.3s;
+}
+
+.wisata-card:hover{
+transform:scale(1.05);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+
+/* GAMBAR DESTINASI */
+
+.card-img-top{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+
+/* HARGA */
+
+.harga{
+color:#ff9800;
+font-weight:bold;
+font-size:18px;
+}
+
+
+/* TOMBOL PESAN */
+
+.pesan-btn{
+padding:7px 20px;
+border-radius:25px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.pesan-btn:hover{
+background:#ff9800;
+color:white;
+transform:scale(1.08);
+}
+
+
+/* ===== FITUR ===== */
+
+.fitur{
+padding:60px 0;
+background:#f5f7fa;
+}
+
+.fitur-card{
+padding:20px;
+background:white;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.fitur-card:hover{
+transform:translateY(-8px);
+}
+
+
+/* ===== FOOTER ===== */
+
+footer{
+background:#1e3c72;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+.wisata-card img{
+height:170px;
+object-fit:cover;
+}
